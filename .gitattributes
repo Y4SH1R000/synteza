@@ -1,0 +1,6 @@
+# Fins de ligne LF partout (le dépôt est publié depuis Windows)
+* text=auto eol=lf
+*.woff2 binary
+*.jpg binary
+*.png binary
+*.zip binary

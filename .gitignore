@@ -1,0 +1,17 @@
+# Materiały źródłowe (PDF-y wykładów, gotowe syntezy) — tylko lokalnie, nie publikujemy ich
+/sources/
+
+# Zależności i wyniki testów
+node_modules/
+/test-results/
+/playwright-report/
+/tests/captures/
+
+# Lokalne ustawienia Claude Code
+.claude/settings.local.json
+.claude/launch.json
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini

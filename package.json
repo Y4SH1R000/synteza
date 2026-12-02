@@ -1,0 +1,22 @@
+{
+  "name": "syntezy-wykladow",
+  "private": true,
+  "description": "Statyczna strona z syntezami wykładów (po polsku). Opublikowana strona nie potrzebuje żadnego z tych narzędzi.",
+  "type": "module",
+  "scripts": {
+    "vendor": "node tools/kopiuj-zasoby.mjs",
+    "katalog": "node tools/katalog.mjs",
+    "sprawdz": "node tools/sprawdz.mjs",
+    "test": "playwright test",
+    "check": "node tools/katalog.mjs --sprawdz && node tools/sprawdz.mjs && playwright test"
+  },
+  "devDependencies": {
+    "@fontsource-variable/caveat": "^5.2.0",
+    "@fontsource-variable/jetbrains-mono": "^5.2.0",
+    "@fontsource/barlow": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@playwright/test": "^1.50.0",
+    "mathjax": "^3.2.2",
+    "node-html-parser": "^7.0.1"
+  }
+}

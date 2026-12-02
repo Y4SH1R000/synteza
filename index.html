@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Moje syntezy wykładów</title>
+<link rel="stylesheet" href="assets/css/synteza.css">
+<script src="katalog.js"></script>
+<script src="assets/js/engine.js"></script>
+</head>
+<body data-page="accueil">
+<header class="site-tete">
+  <div class="site-tete-in">
+    <div class="site-tete-haut">
+      <p class="site-surtitre">Syntezy wykładów · 2026/2027</p>
+      <button type="button" class="btn btn-petit btn-icone" data-action="theme"></button>
+    </div>
+    <h1 class="site-titre">Moje syntezy wykładów</h1>
+    <p class="site-intro">Syntezy do powtórek: wykład wyjaśniony krok po kroku, ze schematami, ramkami i quizami do ćwiczeń. Wybierz przedmiot, żeby zacząć.</p>
+    <label class="recherche">
+      <span class="sr-only">Filtruj syntezy po kodzie lub nazwie</span>
+      <input type="search" placeholder="Filtruj po nazwie przedmiotu…" autocomplete="off">
+    </label>
+  </div>
+</header>
+
+<main class="accueil" id="contenu">
+  <section class="reprendre" hidden></section>
+  <h2>Wszystkie syntezy</h2>
+  <ul class="grille-cours"></ul>
+  <p class="aucun-resultat" hidden>Żadna synteza nie pasuje do tego filtra.</p>
+  <p class="brak-syntez" hidden>Na razie nie ma tu żadnej syntezy — pojawią się, gdy tylko zostaną dodane wykłady.</p>
+  <noscript><p>Włącz JavaScript, żeby zobaczyć listę syntez.</p></noscript>
+</main>
+
+<footer class="site-pied">Prywatne syntezy do nauki, nieoficjalne.</footer>
+</body>
+</html>

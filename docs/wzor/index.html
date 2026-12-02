@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wzór syntezy — Syntezy</title>
+<link rel="stylesheet" href="../../assets/css/synteza.css">
+<script src="data.js"></script>
+<script src="../../assets/js/engine.js"></script>
+</head>
+<body data-page="synthese">
+<!-- WZÓR SYNTEZY: kopiujesz ten folder do syntezy/<id>/ i zastępujesz treść w <main>.
+     <head> zostaje bez zmian (oprócz <title>). Ten wzór nie pojawia się na stronie głównej. -->
+<main id="contenu">
+<header class="intro">
+ <div>
+  <span class="code-cours">Wzór · do kopiowania</span>
+  <h1>Wzór syntezy: wszystkie elementy</h1>
+  <p>Strona pokazuje <b>wszystkie elementy</b>, z których buduje się syntezę: rozdziały, sekcje, ramki, notatki z etykietą (<span class="egz-znacznik">EGZ</span>, Poprawka, Zapamiętaj), wzory, tabele, schematy, mini-quizy, fiszki i test. Służy też do testowania silnika.</p>
+  <p><a class="btn btn-principal" href="#test">Przejdź do testu · 12 pytań</a></p>
+ </div>
+ <figure class="intro-rys" aria-label="Przykładowy rysunek we wstępie">
+  <svg viewBox="0 0 480 300" role="img" aria-label="Rysunek dekoracyjny: trzy próbki"><rect x="2" y="2" width="476" height="296" rx="18" fill="var(--p-stone-200)" stroke="var(--p-stone-500)" stroke-width="3"/><circle cx="130" cy="150" r="60" fill="var(--p-amber-300)"/><circle cx="250" cy="120" r="40" fill="var(--p-teal-300)"/><circle cx="350" cy="180" r="70" fill="var(--p-violet-300)"/></svg>
+  <figcaption class="legenda"><span><i style="background:var(--p-amber-300)"></i>próbka A</span><span><i style="background:var(--p-teal-300)"></i>próbka B</span><span><i style="background:var(--p-violet-300)"></i>próbka C</span></figcaption>
+ </figure>
+</header>
+
+<section class="chapitre" id="r1">
+ <h2>Tekst, ramki i tabele</h2>
+ <p class="chapitre-meta">Główny wątek</p>
+ <p class="lead">Lead: jedno-dwa zdania o tym, czego dotyczy rozdział (opcjonalnie).</p>
+
+ <div class="sec"><h3 id="r1-1" data-court="Ramki"><span class="sn">1.1</span>Ramki .box w siatce .grid2</h3>
+  <p><span class="t">Termin</span> wyróżniony kolorem rozdziału. Strzałki: wilgotność <span class="up">↑</span> → wytrzymałość <span class="dn">↓</span>. Polskie znaki: zażółć gęślą jaźń — ĄĘŁŚŻŹĆŃÓ.</p>
+  <div class="grid2">
+   <div class="box"><h4>Ramka w kolorze rozdziału</h4><ul><li>lista</li><li>w ramce</li></ul></div>
+   <div class="box" style="--k:#dc2626"><h4>Ramka w innym kolorze</h4>atrybut <code>style="--k:#dc2626"</code></div>
+   <div class="box" style="--k:#0f766e"><h4>Wzór w ramce</h4><span class="f">ρ₀ = m / V₀ &nbsp;[kg/m³]</span></div>
+  </div>
+ </div>
+
+ <div class="sec"><h3 id="r1-2" data-court="Notatki z etykietą"><span class="sn">1.2</span>Notatki z etykietą</h3>
+  <div class="note egz"><span class="tag">EGZ</span><div>Temat wskazany przez prowadzącego jako <b>egzaminacyjny</b>.</div></div>
+  <div class="note fix"><span class="tag">Poprawka</span><div>Błąd w notatkach lub slajdach i jego poprawna wersja.</div></div>
+  <div class="note tip"><span class="tag">Zapamiętaj</span><div>Najważniejsza rzecz do zapamiętania.</div></div>
+  <div class="note def"><span class="tag">Definicja</span><div>Definicja pojęcia.</div></div>
+  <div class="note uwaga"><span class="tag">Uwaga</span><div>Częsty błąd, pułapka.</div></div>
+  <div class="note przyklad"><span class="tag">Przykład</span><div>Przykład liczbowy albo z życia.</div></div>
+  <div class="note extra"><span class="tag">Dla ciekawych</span><div>Poza wymaganiami egzaminu. <span class="hand">dopisek odręczny — ąęłśżźćń</span></div></div>
+ </div>
+
+ <div class="sec"><h3 id="r1-3" data-court="Tabela i etapy"><span class="sn">1.3</span>Tabela, etapy procesu i kluczowe liczby</h3>
+  <div class="scroll"><table><thead><tr><th>Materiał</th><th class="r">Gęstość [kg/m³]</th><th>Uwagi</th></tr></thead><tbody>
+   <tr><td>Woda</td><td class="r">1000</td><td>w 4 °C</td></tr>
+   <tr><td>Beton zwykły</td><td class="r">2000–2600</td><td>przykładowa wartość</td></tr></tbody></table></div>
+  <ol class="steps"><li><b>Pierwszy etap</b> – numeracja rzymska (I, II, III…)</li><li><b>Drugi etap</b></li><li><b>Trzeci etap</b> – <code>class="steps arabskie"</code> daje 1, 2, 3</li></ol>
+  <div class="keynums"><div><span>1000 kg/m³</span>gęstość wody</div><div><span>28 dni</span>badanie wytrzymałości</div><div><span>pH ≈ 13</span>odczyn betonu</div></div>
+ </div>
+ <div data-mini-quiz data-type="qcm" data-ch="r1" data-n="4"></div>
+</section>
+
+<section class="chapitre" id="r2">
+ <h2>Wzory i schematy</h2>
+ <p class="chapitre-meta">Główny wątek</p>
+
+ <div class="sec"><h3 id="r2-1" data-court="Wzory LaTeX"><span class="sn">2.1</span>Wzory (MathJax, <code>math: true</code>)</h3>
+  <p>Wzór w linii: \(\rho = \dfrac{m}{V}\). Wzór wyśrodkowany:</p>
+  \[ s = \frac{\rho_0}{\rho} \cdot 100\% \]
+  <div class="box"><h4>Wzór w ramce z opisem</h4><span class="f">W = C·w_c + K·w_k</span><br>W, C, K – woda, cement, kruszywo w 1 m³ mieszanki.</div>
+ </div>
+
+ <div class="sec"><h3 id="r2-2" data-court="Ściąga wzorów"><span class="sn">2.2</span>Ściąga wzorów (tryb powtórki)</h3>
+  <div class="fiches-formules" data-revision-formules>
+   <div class="fgrid">
+    <div class="fcard"><div class="fhead"><span class="fname">Gęstość</span><span class="src">wykład 1</span></div><span class="feq">ρ = m / V</span><dl><dt>m</dt><dd>masa [kg]</dd><dt>V</dt><dd>objętość [m³]</dd></dl></div>
+    <div class="fcard"><div class="fhead"><span class="fname">Pole koła</span><span class="src">wykład 2</span></div><span class="feq">P = π r²</span><dl><dt>r</dt><dd>promień</dd></dl></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec"><h3 id="r2-3" data-court="Schemat SVG"><span class="sn">2.3</span>Schemat SVG</h3>
+  <figure>
+   <svg viewBox="0 0 520 120" role="img" aria-label="Schemat: od surowca do wyrobu">
+    <defs><marker id="strzalka" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--p-slate-500)"/></marker></defs>
+    <rect x="10" y="35" width="140" height="50" rx="10" fill="var(--p-teal-100)" stroke="var(--p-teal-600)" stroke-width="2"/>
+    <text x="80" y="65" text-anchor="middle" font-size="16" font-family="Barlow, sans-serif" fill="var(--p-teal-900)">Surowiec</text>
+    <path d="M155 60 H 185" stroke="var(--p-slate-500)" stroke-width="2" marker-end="url(#strzalka)"/>
+    <rect x="190" y="35" width="140" height="50" rx="10" fill="var(--p-violet-100)" stroke="var(--p-violet-600)" stroke-width="2"/>
+    <text x="260" y="65" text-anchor="middle" font-size="16" font-family="Barlow, sans-serif" fill="var(--p-violet-900)">Obróbka</text>
+    <path d="M335 60 H 365" stroke="var(--p-slate-500)" stroke-width="2" marker-end="url(#strzalka)"/>
+    <rect x="370" y="35" width="140" height="50" rx="10" fill="var(--p-amber-100)" stroke="var(--p-amber-600)" stroke-width="2"/>
+    <text x="440" y="65" text-anchor="middle" font-size="16" font-family="Barlow, sans-serif" fill="var(--p-amber-900)">Wyrób</text>
+   </svg>
+   <figcaption>Rys. 1 — kolory ze zmiennych <code>--p-*</code> odwracają się w trybie ciemnym.</figcaption>
+  </figure>
+ </div>
+ <div data-mini-quiz data-type="qcm" data-ch="r2" data-n="4"></div>
+</section>
+
+<section class="chapitre quiz" id="fiszki">
+ <h2>Fiszki i prawda/fałsz</h2>
+ <p class="chapitre-meta">Powtórka</p>
+ <div data-mini-quiz data-type="cartes"></div>
+ <div data-mini-quiz data-type="vf"></div>
+</section>
+
+<section class="chapitre quiz" id="test">
+ <h2>Test wielokrotnego wyboru</h2>
+ <p class="chapitre-meta">Sprawdź się</p>
+ <div data-qcm></div>
+</section>
+
+<footer class="pied-synthese">Stopka: źródła (wykłady, slajdy, skrypt, notatki) i uwagi o poprawionych błędach.</footer>
+</main>
+</body>
+</html>
